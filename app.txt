@@ -3,4 +3,5 @@ int main(){
 printf("library management\n");
 printf("adding the details\n");
 printf("the details of books\n");
+printf("the details of students\n");
 
