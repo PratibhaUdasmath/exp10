@@ -4,4 +4,8 @@ printf("library management\n");
 printf("adding the details\n");
 printf("the details of books\n");
 printf("the details of students\n");
+printf("the return details\n");
+return 0;
+}
+
 
